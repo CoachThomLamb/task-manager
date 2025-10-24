@@ -1,0 +1,9 @@
+use a .tsk suffix to indicate it is a file that has tasks in it ? 
+how do you currently manage your day ? Triage is important. 
+Tagging is nice. 
+AKRAS 
+initial prompt - I want a task list with a filter. I want it to run on a browser. 
+We can probably use Vite initially bc its a simpler framework. 
+I want all the tasks stored locally in a sqlite db so there is persistance. 
+Maybe I can use python instead to generate the html views ? But I am going to want react so I can crud the tasks ...
+The value is in talking to the LLM 
